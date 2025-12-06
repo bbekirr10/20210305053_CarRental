@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="30dp"
+    android:background="#A8BBA3">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="50dp"
+        android:text="Select Entry Type"
+        android:textColor="#333"
+        android:textSize="24sp"
+        android:textStyle="bold" />
+
+    <Button
+        android:id="@+id/btnRoleAdmin"
+        android:layout_width="match_parent"
+        android:layout_height="80dp"
+        android:layout_marginBottom="20dp"
+        android:backgroundTint="#3F51B5"
+        android:text="Admin Login"
+        android:textColor="#F1E2E2"
+        android:textSize="20sp" />
+
+    <Button
+        android:id="@+id/btnRoleCustomer"
+        android:layout_width="match_parent"
+        android:layout_height="80dp"
+        android:backgroundTint="#4CAF50"
+        android:text="Customer Login"
+        android:textColor="#F1E2E2"
+        android:textSize="20sp" />
+
+</LinearLayout>
